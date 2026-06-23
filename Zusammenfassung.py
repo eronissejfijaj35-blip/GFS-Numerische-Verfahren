@@ -19,7 +19,7 @@ Formel: ∫ᵃᵇ f(x)dx ≈ (b-a)/(2n) * [f(x₀) + 2f(x₁) + ... + 2f(xₙ₋
 
 Vorteil:  
   ✓ Einfach zu verstehen und zu programmieren
-  ✓ Lineare Konvergenz
+  ✓ Konvergenzordnung 2 -> O(h²), O(1/n²)
   ✓ Gutes Preis-Leistungs-Verhältnis
 
 Nachteil:
@@ -95,7 +95,7 @@ print("""
 vergleich = [
     ["Verfahren", "Zweck", "Konvergenz", "Komplexität", "Praktisch"],
     ["-" * 25, "-" * 15, "-" * 15, "-" * 12, "-" * 15],
-    ["Trapezregel", "Integration", "Linear O(h²)", "Mittel", "Ja"],
+    ["Trapezregel", "Integration", "Konvergenzordnung 2 O(h²)", "Mittel", "Ja"],
     ["Zentrale Diff.", "Ableitung", "O(h²)", "Einfach", "Ja"],
     ["Newton", "Nullstelle", "Quadratisch", "Mittel", "Ja (mit f')"],
 ]
